@@ -1,0 +1,130 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+        102030405060708090A00001 /* Project object */ = {
+            isa = PBXProject;
+            attributes = { LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; };
+            buildConfigurationList = 102030405060708090A00002;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = zh_CN;
+            hasScannedForEncodings = 0;
+            knownRegions = (zh_CN, Base);
+            mainGroup = 102030405060708090A00003;
+            productRefGroup = 102030405060708090A00004;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (102030405060708090A00005);
+        };
+        102030405060708090A00002 /* Project configurations */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (102030405060708090A00006, 102030405060708090A00007);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        102030405060708090A00003 /* Root group */ = {
+            isa = PBXGroup;
+            children = (102030405060708090A00008, 102030405060708090A00004);
+            sourceTree = "<group>";
+        };
+        102030405060708090A00004 /* Products */ = {
+            isa = PBXGroup;
+            children = (102030405060708090A00009);
+            name = Products;
+            sourceTree = "<group>";
+        };
+        102030405060708090A00005 /* BalanceCarJoystick */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = 102030405060708090A0000A;
+            buildPhases = (102030405060708090A0000B, 102030405060708090A00013, 102030405060708090A00014);
+            buildRules = ();
+            dependencies = ();
+            name = BalanceCarJoystick;
+            productName = BalanceCarJoystick;
+            productReference = 102030405060708090A00009;
+            productType = "com.apple.product-type.application";
+        };
+        102030405060708090A00006 = {
+            isa = XCBuildConfiguration;
+            buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; };
+            name = Debug;
+        };
+        102030405060708090A00007 = {
+            isa = XCBuildConfiguration;
+            buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; };
+            name = Release;
+        };
+        102030405060708090A00008 /* App files */ = {
+            isa = PBXGroup;
+            children = (102030405060708090A0000C, 102030405060708090A0000D, 102030405060708090A0000E, 102030405060708090A0000F, 102030405060708090A00015);
+            path = BalanceCarJoystick;
+            sourceTree = "<group>";
+        };
+        102030405060708090A00009 /* App */ = {
+            isa = PBXFileReference;
+            explicitFileType = wrapper.application;
+            path = BalanceCarJoystick.app;
+            sourceTree = BUILT_PRODUCTS_DIR;
+        };
+        102030405060708090A0000A /* Target configurations */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (102030405060708090A00010, 102030405060708090A00011);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        102030405060708090A0000B /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (102030405060708090A00016, 102030405060708090A00017, 102030405060708090A00018);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        102030405060708090A0000C = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceCarJoystickApp.swift; sourceTree = "<group>"; };
+        102030405060708090A0000D = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothRemote.swift; sourceTree = "<group>"; };
+        102030405060708090A0000E = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JoystickProtocol.swift; sourceTree = "<group>"; };
+        102030405060708090A0000F = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        102030405060708090A00010 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 2;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = BalanceCarJoystick/Info.plist;
+                LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+                MARKETING_VERSION = 1.1;
+                PRODUCT_BUNDLE_IDENTIFIER = cn.balancecar.joystick.ios;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Debug;
+        };
+        102030405060708090A00011 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 2;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = BalanceCarJoystick/Info.plist;
+                LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+                MARKETING_VERSION = 1.1;
+                PRODUCT_BUNDLE_IDENTIFIER = cn.balancecar.joystick.ios;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SWIFT_COMPILATION_MODE = wholemodule;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Release;
+        };
+        102030405060708090A00013 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        102030405060708090A00014 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (102030405060708090A00019); runOnlyForDeploymentPostprocessing = 0; };
+        102030405060708090A00015 = { isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        102030405060708090A00016 = { isa = PBXBuildFile; fileRef = 102030405060708090A0000C; };
+        102030405060708090A00017 = { isa = PBXBuildFile; fileRef = 102030405060708090A0000D; };
+        102030405060708090A00018 = { isa = PBXBuildFile; fileRef = 102030405060708090A0000E; };
+        102030405060708090A00019 = { isa = PBXBuildFile; fileRef = 102030405060708090A00015; };
+    };
+    rootObject = 102030405060708090A00001;
+}
