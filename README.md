@@ -2,7 +2,6 @@
 
 基于 STM32F103C8T6 和江协科技《平衡车入门教程》的两轮自平衡控制工程。当前主分支为 HAL 移植后的工程，包含姿态融合、三环 PID、双路电机控制、编码器测速、OLED 显示、蓝牙遥控及上位机在线调参。
 
-[标准外设库版本（历史分支）](https://github.com/kaiture/balancecar/tree/legacy/stdperiph) · [江协原教程](https://jiangxiekeji.com/tutorial/phc.html)
 
 ## 快速开始
 
