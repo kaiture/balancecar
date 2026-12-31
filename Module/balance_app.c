@@ -35,7 +35,7 @@ static PID_t SpeedPID = {
     .OutMax = 20.0f, .OutMin = -20.0f,
     .ErrorIntMax = 150.0f, .ErrorIntMin = -150.0f
 };
-/* 转向环用左轮速度减右轮速度作为反馈。默认增益均为零，设定增益后才会产生差动 PWM。 */
+/* 转向环用左轮速度减右轮速度作为反馈，输出用于产生两轮的差动 PWM。 */
 static PID_t TurnPID = {
     .Kp = 4.0f, .Ki = 3.0f, .Kd = 0.0f,
     .OutMax = 50.0f, .OutMin = -50.0f,
